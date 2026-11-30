@@ -103,7 +103,7 @@
 ## 📈 Activity graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Devid7733&bg_color=0f172a&color=cbd5e1&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&radius=10" alt="Contribution activity graph" width="100%" />
+  <img src="./profile-3d-contrib/profile-devid.svg" alt="3D contribution calendar" width="100%" />
 </p>
 
 <br/>
