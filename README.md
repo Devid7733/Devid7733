@@ -48,7 +48,7 @@
 
 </td>
 <td valign="top" align="right" width="45%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devid7733&langs_count=8&layout=compact&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&border_color=38bdf8&border_radius=10" alt="Top languages" width="100%" />
+<img src="./profile-3d-contrib/profile-devid.svg" alt="3D contribution calendar" width="100%" />
 </td>
 </tr>
 </table>
