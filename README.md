@@ -1,112 +1,21 @@
-<!-- Save this as README.md in a PUBLIC repo named exactly: Devid7733/Devid7733 -->
+# 💫 About Me:
+🔭 I'm currently working on Spring Boot microservices and full-stack web apps<br>👯 I'm looking to collaborate on backend, full-stack and AI engineering projects<br>🌱 I'm currently learning local LLM deployment (Ollama, vLLM, Hugging Face) and RAG pipelines (LangChain, LlamaIndex)<br>💬 Ask me about Spring Boot, Spring Security, Keycloak/OAuth2, Next.js and Docker<br>⚡ Fun fact: I taught robotics before I became a developer
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:38bdf8&text=Loem%20Devid&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Junior%20Software%20Developer&descSize=20&descAlignY=60&animation=fadeIn" alt="Loem Devid - Junior Software Developer" />
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:loemdevid10@gmail.com) 
 
-<a href="https://github.com/Devid7733">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Spring+Boot+%26+Microservices;AI+Engineering+%C2%B7+Local+LLMs+%26+RAG;Next.js+%C2%B7+PostgreSQL+%C2%B7+Docker;Based+in+Phnom+Penh%2C+Cambodia" alt="Typing animation" />
-</a>
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Devid7733&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Devid7733&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Devid7733&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<br/>
-
-<a href="https://loemdevid.site"><img src="https://img.shields.io/badge/Portfolio-loemdevid.site-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
-<a href="mailto:loemdevid10@gmail.com"><img src="https://img.shields.io/badge/Email-loemdevid10%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Devid7733&label=Profile%20views&color=0f172a&style=for-the-badge" alt="Profile views" />
-
-</div>
-
----
-
-## 👋 About me
-
-I'm a Business IT student at the **National University of Management** and a **Korea Software HRD Center (KSHRD)** trainee with **1,440 hours** of training in Java, Spring Boot and Next.js.
-Right now I'm specializing in **AI engineering with local LLMs and RAG**, and in **Spring microservices**.
-
-Before software, I taught robotics at an international school, which is where I learned to explain hard things simply.
-
-- 🔭 **Building:** [WebBlock](#-featured-projects), a website builder for small businesses
-- 🧠 **Learning:** local LLM deployment (Ollama, vLLM, Hugging Face) and RAG pipelines (LangChain, LlamaIndex)
-- ⚙️ **Comfortable with:** Spring Security, OAuth2/Keycloak, Docker, CI/CD on Google Cloud
-- 🌏 **Languages:** Khmer (native) · English (good) · Korean (basic)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Devid7733&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Devid7733&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠️ Tech stack
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,postgres,redis,prisma&theme=dark" alt="Backend stack" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=nextjs,ts,js,tailwind,html,css&theme=dark" alt="Frontend stack" />
-
-**AI engineering (local LLM)**
-
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /><br/>
-<img src="https://img.shields.io/badge/Ollama-0f172a?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/vLLM-0f172a?style=for-the-badge&logoColor=white" alt="vLLM" />
-<img src="https://img.shields.io/badge/Hugging%20Face-0f172a?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/LlamaIndex-0f172a?style=for-the-badge&logoColor=white" alt="LlamaIndex" />
-<img src="https://img.shields.io/badge/Spring%20AI-0f172a?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring AI" />
-
-**Auth, DevOps & tools**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,linux,git,github&theme=dark" alt="DevOps stack" /><br/>
-<img src="https://img.shields.io/badge/Keycloak-0f172a?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak" />
-<img src="https://img.shields.io/badge/Spring%20Security-0f172a?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
-<img src="https://img.shields.io/badge/JWT-0f172a?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-
-**Design**
-
-<img src="https://skillicons.dev/icons?i=figma,ps&theme=dark" alt="Design tools" />
-
----
-
-## 🚀 Featured projects
-
-| Project | What it is | Tech |
-| :-- | :-- | :-- |
-| **APILens** <br/> <sub>Team · KSHRD</sub> | API version manager. I built the Dashboard service (frontend and backend), the Google Cloud deployment and the CI/CD pipeline. | `Next.js` `Spring Boot` `PostgreSQL` `Redis` `Spring AI` `Docker` |
-| **RobotIoKit** <br/> <sub>Solo · University thesis</sub> | Robotics e-commerce platform with Bakong KHQR checkout, an admin dashboard and a Khmer/English AI tutor chatbot. | `Next.js` `PostgreSQL` `Prisma` `NextAuth` `SEA-LION AI` |
-| **WebBlock** <br/> <sub>Team · In progress</sub> | Website builder for small businesses: visual site editor, product management, subdomain publishing and an admin portal. | `Next.js` `TypeScript` `Keycloak` `Spring Boot microservices` `Kubernetes` |
-
-> More on my [portfolio](https://loemdevid.site) and in my [repositories](https://github.com/Devid7733?tab=repositories).
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Devid7733&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devid7733&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Devid7733&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-</div>
-
----
-
-## 🎓 Education
-
-- **IT Training**, Korea Software HRD Center (Feb – Dec 2026): Basic Course 810 hrs + Advanced Course 630 hrs, core track AI Engineering
-- **Bachelor's in Business Information Technology**, National University of Management (2023 – 2026)
-
----
-
-## 🤝 Let's connect
-
-I'm open to junior backend, full-stack and AI engineering opportunities and to team projects. The best way to reach me is email.
-
-<div align="center">
-
-<a href="mailto:loemdevid10@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://loemdevid.site"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
-<a href="https://github.com/Devid7733"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:38bdf8,100:0f172a&section=footer" alt="" />
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
