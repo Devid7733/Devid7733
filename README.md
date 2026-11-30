@@ -4,7 +4,7 @@
 -->
 
 <!-- Animated retro intro -->
-<a href="https://github.com/Devid7733"><img src="./assets/header.svg" alt="Hello Folks! My name is Devid. Software Developer. Welcome to my GitHub profile." width="100%" /></a>
+<a href="https://github.com/Devid7733"><img src="./header.svg" alt="Hello Folks! My name is Devid. Software Developer. Welcome to my GitHub profile." width="100%" /></a>
 
 <!-- Social section -->
 <h1 align="center">🌐 Find me on</h1>
