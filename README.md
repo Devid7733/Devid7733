@@ -32,10 +32,10 @@
       alt="LinkedIn"
     />
   </a>
-  <a href="https://www.facebook.com/loemdevid10">
+  <a href="https://t.me/loemdevid">
     <img
-      src="https://img.shields.io/badge/Facebook-38bdf8?style=for-the-badge&logo=facebook&logoColor=0f172a"
-      alt="Facebook"
+      src="https://img.shields.io/badge/Telegram-38bdf8?style=for-the-badge&logo=telegram&logoColor=0f172a"
+      alt="Telegram"
     />
   </a>
   <a href="mailto:loemdevid10@gmail.com">
