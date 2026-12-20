@@ -22,7 +22,7 @@ jobs:
           options: >-
             username=Devid7733&show_icons=true&count_private=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&border_color=38bdf8&border_radius=10
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_STATS }}
           fail_on_error: "true"
 
       - name: Generate top languages card
@@ -32,7 +32,7 @@ jobs:
           options: >-
             username=Devid7733&langs_count=8&layout=compact&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&border_color=38bdf8&border_radius=10
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_STATS }}
           fail_on_error: "true"
 
       - name: Commit and push cards
